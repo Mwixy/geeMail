@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' *; img-src * data: blob:; font-src 'self' data: *; media-src * data: blob:; frame-src 'self' about: data:; connect-src 'none'; object-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>geeMail</title>
+  <link rel="stylesheet" href="../../node_modules/material-symbols/outlined.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="topbar">
+      <button class="icon-btn" id="menuBtn" title="Ana menü"><span class="ms">menu</span></button>
+      <a class="brand" id="brand" href="#" title="Gelen Kutusu">
+        <img src="logo.svg" alt="" width="34" height="34">
+        <span class="brand-name">geeMail</span>
+      </a>
+      <div class="search-wrap" id="searchWrap">
+        <form class="search" id="searchForm" autocomplete="off">
+          <button type="submit" class="icon-btn sm" title="Ara"><span class="ms">search</span></button>
+          <input id="searchInput" type="text" placeholder="Postalarda arayın" spellcheck="false">
+          <button type="button" class="icon-btn sm hidden" id="searchClear" title="Aramayı temizle"><span class="ms">close</span></button>
+          <button type="button" class="icon-btn sm" id="searchOptions" title="Arama seçeneklerini göster"><span class="ms">tune</span></button>
+        </form>
+        <div class="search-pop hidden" id="searchPop"></div>
+      </div>
+      <div class="top-actions">
+        <span class="status-dot hidden" id="offline" title="Bağlantı yok"><span class="ms">cloud_off</span></span>
+        <button class="icon-btn" id="helpBtn" title="Destek"><span class="ms">help</span></button>
+        <button class="icon-btn" id="settingsBtn" title="Ayarlar"><span class="ms">settings</span></button>
+        <button class="avatar-btn" id="avatarBtn" title="Hesap"></button>
+      </div>
+    </header>
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main" id="main"></main>
+    <aside class="drawer hidden" id="drawer"></aside>
+  </div>
+  <div id="composeDock" class="compose-dock"></div>
+  <div id="snackbar" class="snackbar hidden"></div>
+  <div id="overlay"></div>
+  <script src="mock.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
