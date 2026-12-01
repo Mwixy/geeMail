@@ -1,7 +1,7 @@
 {
   "name": "geemail",
   "productName": "geeMail",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Herhangi bir IMAP/SMTP e-posta hesabına bağlanan Türkçe masaüstü e-posta istemcisi",
   "main": "src/main.js",
   "author": {
